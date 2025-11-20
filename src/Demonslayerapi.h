@@ -123,5 +123,4 @@ public:
         return make_api_call("/combat-styles/" + build_query_params(params),"GET");
     }
 };
-
 #endif
